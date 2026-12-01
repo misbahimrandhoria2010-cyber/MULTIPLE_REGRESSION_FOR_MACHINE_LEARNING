@@ -43,7 +43,7 @@ X2icap X sub 2 i end-sub
 * **Machine Learning:** scikit-learn
 * **Visualization:** matplotlib
 
-#   Model Insights & Parameters
+####   Model Insights & Parameters
 
 After training on a 75/25 train-test split, the OLS algorithm yielded the following weights: 
 
@@ -51,13 +51,13 @@ After training on a 75/25 train-test split, the OLS algorithm yielded the follow
 * **Distance Coefficient (β₁):** 0.4910 Wh/m *(Energy increase per meter)*
 * **Payload Coefficient (β₂):** 1.5785 Wh/kg *(Energy increase per kilogram)*
 
-#  Final Equation:
+####  Final Equation:
 
 Energy (Wh)=2.0327+0.4910×(Distance_m)+1.5785×(Payload_kg)Energy (Wh) equals 2.0327 plus 0.4910 cross open paren Distance_m close paren plus 1.5785 cross open paren Payload_kg close paren
 Energy (Wh)=2.0327+0.4910×(Distance_m)+1.5785×(Payload_kg)
  
 
-#     Model Evaluation (Test Set Results)
+### Model Evaluation (Test Set Results)
 
 The model shows exceptional predictive power with the following regression metrics: 
 
